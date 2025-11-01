@@ -1,0 +1,7 @@
+<resources> 
+    <string name="app_name">quizapp</string> 
+    <!-- ✅ Facebook App Config --> 
+    <string name="facebook_app_id">1857806275144121</string>
+    <string name="facebook_client_token">8b6b8cf3bc2a734bb0c6447439bb941c</string> 
+    <string name="fb_login_protocol_scheme">fb1857806275144121</string>
+ </resources>
